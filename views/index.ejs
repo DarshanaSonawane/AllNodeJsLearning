@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="w-full min-h-screen bg-zinc-900 flex items-center justify-center">
+        
+        <form  action="/register" method="POST" class="bg-zinc-800 p-8 rounded-xl shadow-lg flex flex-col gap-4 w-96">
+            
+            <h1 class="text-white text-3xl font-bold text-center mb-4">
+                Create Account
+            </h1>
+
+            <input
+                type="text"
+                placeholder="Name"
+                name="name"
+                class="p-3 rounded-lg bg-zinc-700 text-white outline-none focus:ring-2 focus:ring-blue-500"
+            >
+
+            <input
+                type="text"
+                placeholder="Username"
+                name="username"
+                class="p-3 rounded-lg bg-zinc-700 text-white outline-none focus:ring-2 focus:ring-blue-500"
+            >
+
+            <input
+                type="email"
+                placeholder="Email"
+                name="email"
+                class="p-3 rounded-lg bg-zinc-700 text-white outline-none focus:ring-2 focus:ring-blue-500"
+            >
+<input
+    type="password"
+    placeholder="Password"
+    name="password"
+    class="p-3 rounded-lg bg-zinc-700 text-white outline-none"
+/>
+            <input
+                type="number"
+                placeholder="Age"
+                name="age"
+                class="p-3 rounded-lg bg-zinc-700 text-white outline-none focus:ring-2 focus:ring-blue-500"
+            >
+
+            <input
+                type="submit"
+                value="Create Account"
+                class="bg-blue-600 text-white py-3 rounded-lg cursor-pointer hover:bg-blue-700 transition"
+            >
+
+        </form>
+
+    </div>
+</body>
+</html>
